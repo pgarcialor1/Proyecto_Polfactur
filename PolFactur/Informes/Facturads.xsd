@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="Facturads" targetNamespace="http://tempuri.org/Facturads.xsd" xmlns:mstns="http://tempuri.org/Facturads.xsd" xmlns="http://tempuri.org/Facturads.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="Facturads" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="Facturads" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="Facturads">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="FacturaCabecera" msprop:Generator_RowEvHandlerName="FacturaCabeceraRowChangeEventHandler" msprop:Generator_RowDeletedName="FacturaCabeceraRowDeleted" msprop:Generator_RowDeletingName="FacturaCabeceraRowDeleting" msprop:Generator_RowEvArgName="FacturaCabeceraRowChangeEvent" msprop:Generator_TablePropName="FacturaCabecera" msprop:Generator_RowChangedName="FacturaCabeceraRowChanged" msprop:Generator_UserTableName="FacturaCabecera" msprop:Generator_RowChangingName="FacturaCabeceraRowChanging" msprop:Generator_RowClassName="FacturaCabeceraRow" msprop:Generator_TableClassName="FacturaCabeceraDataTable" msprop:Generator_TableVarName="tableFacturaCabecera">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="NumeroFactura" msprop:Generator_ColumnPropNameInTable="NumeroFacturaColumn" msprop:Generator_ColumnPropNameInRow="NumeroFactura" msprop:Generator_UserColumnName="NumeroFactura" msprop:Generator_ColumnVarNameInTable="columnNumeroFactura" type="xs:string" minOccurs="0" />
+              <xs:element name="Cliente" msprop:Generator_ColumnPropNameInTable="ClienteColumn" msprop:Generator_ColumnPropNameInRow="Cliente" msprop:Generator_UserColumnName="Cliente" msprop:Generator_ColumnVarNameInTable="columnCliente" type="xs:string" minOccurs="0" />
+              <xs:element name="FechaFactura" msprop:Generator_ColumnPropNameInTable="FechaFacturaColumn" msprop:Generator_ColumnPropNameInRow="FechaFactura" msprop:Generator_UserColumnName="FechaFactura" msprop:Generator_ColumnVarNameInTable="columnFechaFactura" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Total" msprop:Generator_ColumnPropNameInTable="TotalColumn" msprop:Generator_ColumnPropNameInRow="Total" msprop:Generator_UserColumnName="Total" msprop:Generator_ColumnVarNameInTable="columnTotal" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Estado" msprop:Generator_ColumnPropNameInTable="EstadoColumn" msprop:Generator_ColumnPropNameInRow="Estado" msprop:Generator_UserColumnName="Estado" msprop:Generator_ColumnVarNameInTable="columnEstado" type="xs:string" minOccurs="0" />
+              <xs:element name="BaseImponible" msprop:Generator_ColumnPropNameInTable="BaseImponibleColumn" msprop:Generator_ColumnPropNameInRow="BaseImponible" msprop:Generator_UserColumnName="BaseImponible" msprop:Generator_ColumnVarNameInTable="columnBaseImponible" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Iva" msprop:Generator_ColumnPropNameInTable="IvaColumn" msprop:Generator_ColumnPropNameInRow="Iva" msprop:Generator_UserColumnName="Iva" msprop:Generator_ColumnVarNameInTable="columnIva" type="xs:decimal" minOccurs="0" />
+              <xs:element name="DniNif" msprop:Generator_ColumnPropNameInRow="DniNif" msprop:Generator_ColumnPropNameInTable="DniNifColumn" msprop:Generator_ColumnVarNameInTable="columnDniNif" msprop:Generator_UserColumnName="DniNif" type="xs:string" minOccurs="0" />
+              <xs:element name="Direccion" msprop:Generator_ColumnPropNameInRow="Direccion" msprop:Generator_ColumnPropNameInTable="DireccionColumn" msprop:Generator_ColumnVarNameInTable="columnDireccion" msprop:Generator_UserColumnName="Direccion" type="xs:string" minOccurs="0" />
+              <xs:element name="Telefono" msprop:Generator_ColumnPropNameInRow="Telefono" msprop:Generator_ColumnPropNameInTable="TelefonoColumn" msprop:Generator_ColumnVarNameInTable="columnTelefono" msprop:Generator_UserColumnName="Telefono" type="xs:string" minOccurs="0" />
+              <xs:element name="Email" msprop:Generator_ColumnPropNameInRow="Email" msprop:Generator_ColumnPropNameInTable="EmailColumn" msprop:Generator_ColumnVarNameInTable="columnEmail" msprop:Generator_UserColumnName="Email" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="FacturaLineas" msprop:Generator_RowEvHandlerName="FacturaLineasRowChangeEventHandler" msprop:Generator_RowDeletedName="FacturaLineasRowDeleted" msprop:Generator_RowDeletingName="FacturaLineasRowDeleting" msprop:Generator_RowEvArgName="FacturaLineasRowChangeEvent" msprop:Generator_TablePropName="FacturaLineas" msprop:Generator_RowChangedName="FacturaLineasRowChanged" msprop:Generator_UserTableName="FacturaLineas" msprop:Generator_RowChangingName="FacturaLineasRowChanging" msprop:Generator_RowClassName="FacturaLineasRow" msprop:Generator_TableClassName="FacturaLineasDataTable" msprop:Generator_TableVarName="tableFacturaLineas">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="NombreProducto" msprop:Generator_ColumnPropNameInTable="NombreProductoColumn" msprop:Generator_ColumnPropNameInRow="NombreProducto" msprop:Generator_UserColumnName="NombreProducto" msprop:Generator_ColumnVarNameInTable="columnNombreProducto" type="xs:string" minOccurs="0" />
+              <xs:element name="Cantidad" msprop:Generator_ColumnPropNameInTable="CantidadColumn" msprop:Generator_ColumnPropNameInRow="Cantidad" msprop:Generator_UserColumnName="Cantidad" msprop:Generator_ColumnVarNameInTable="columnCantidad" type="xs:int" minOccurs="0" />
+              <xs:element name="PrecioUnitario" msprop:Generator_ColumnPropNameInTable="PrecioUnitarioColumn" msprop:Generator_ColumnPropNameInRow="PrecioUnitario" msprop:Generator_UserColumnName="PrecioUnitario" msprop:Generator_ColumnVarNameInTable="columnPrecioUnitario" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Subtotal" msprop:Generator_ColumnPropNameInTable="SubtotalColumn" msprop:Generator_ColumnPropNameInRow="Subtotal" msprop:Generator_UserColumnName="Subtotal" msprop:Generator_ColumnVarNameInTable="columnSubtotal" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

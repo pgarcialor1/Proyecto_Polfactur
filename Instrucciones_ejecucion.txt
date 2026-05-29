@@ -1,0 +1,41 @@
+INSTRUCCIONES PARA EJECUTAR POLFACTUR
+
+1. Abrir Docker Desktop.
+
+2. Abrir PowerShell o CMD en la carpeta principal del proyecto, donde está el archivo docker-compose.yml.
+
+3. Ejecutar:
+
+docker compose up -d
+
+4. Comprobar que el contenedor está iniciado:
+
+docker ps
+
+Debe aparecer el contenedor mysql_polfactur o similar, usando el puerto 3307.
+
+5. Si la base de datos aparece vacía, importar manualmente el SQL:
+
+Get-Content .\sql\polfacturbd.sql | docker exec -i mysql_polfactur mysql -u root -proot polfacturbd
+
+6. Abrir la solución:
+
+PolFactur\PolFactur.sln
+
+7. Ejecutar el proyecto desde Visual Studio 2022.
+
+DATOS DE CONEXIÓN MYSQL:
+Servidor: localhost
+Puerto: 3307
+Base de datos: polfacturbd
+Usuario: polfactur
+Contraseña: polfactur123
+
+8. Acceso dentro del programa
+
+Administrador
+	Usuario: admin
+	Contraseña: admin123
+Usuario
+	Usuario: usuario
+	Contraseña: usuario123
